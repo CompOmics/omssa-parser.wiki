@@ -2,7 +2,7 @@
 
 ----
 
-**Changes in omssa-parser v1.8.0 - (November 11. 2016):**
+**Changes in omssa-parser v1.8.0 - (December 11. 2016):**
 
 * FEATURE IMPROVEMENT: Removed the references to the deprecated EBI Nexus repository.
 * LIBRARY UPDATE: Updated utilities to version 4.8.7.
